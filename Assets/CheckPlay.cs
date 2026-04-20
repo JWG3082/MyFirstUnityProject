@@ -7,6 +7,7 @@ using UnityEngine.Video;
 
 public class CheckPlay : MonoBehaviour
 {
+    // 바꾸기.
     public AudioSource source;
     public Light light;
     private bool isColorPlay = false;
